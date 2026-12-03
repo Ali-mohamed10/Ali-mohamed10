@@ -17,7 +17,7 @@ Full Stack Developer building end-to-end commercial web applications with React.
 
 **State and Data:** TanStack Query, Redux Toolkit, React Hook Form, REST APIs
 
-**Backend and Tools:** Node.js, Express, PHP (Laravel), ASP.NET, PostgreSQL, MySQL, SQL Server, Git, GitHub, Vite, Postman, Vercel
+**Backend and Tools:** Node.js, Express, PHP (Laravel), ASP.NET, PostgreSQL, MySQL, SQL Server, JWT, ORM, Docker, CI/CD, Linux, Testing, Git, GitHub, Vite, Postman, Vercel
 
 ## Let’s Connect
 
