@@ -21,4 +21,4 @@ Full Stack Developer building end-to-end commercial web applications with React.
 
 ## Let’s Connect
 
-Open to Frontend and Full Stack opportunities. Reach me through [LinkedIn](https://www.linkedin.com/in/ali-mohamed-10ali/).
+Open to Frontend, Back-end, and Full Stack opportunities. Reach me through [LinkedIn](https://www.linkedin.com/in/ali-mohamed-10ali/).
