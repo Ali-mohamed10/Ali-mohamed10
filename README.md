@@ -1,6 +1,6 @@
 # Ali Mohamed
 
-Frontend-focused Full Stack Developer based in Giza, Egypt. I build responsive web applications with React, Next.js, TypeScript, and Node.js.
+Full Stack Developer building end-to-end commercial web applications with React.js, TypeScript, and Node.js. Based in Giza, Egypt.
 
 [Portfolio](https://ali-dev400.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ali-mohamed-10ali/)
 
